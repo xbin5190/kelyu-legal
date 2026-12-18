@@ -17,12 +17,57 @@
 </head>
 <body>
   <header>
-    <strong>Kelyu · iOS 1.0.0</strong>
+    <strong>Kelyu · iOS</strong>
     <nav><a href="#en">English</a> · <a href="#zh" lang="zh-Hans">简体中文</a></nav>
   </header>
   <main>
     <section id="en">
-      <h1>Privacy Policy</h1>
+      <h1>Privacy Policy · iOS 1.1.0</h1>
+      <p>Effective December 17, 2026 · Yabin Xue · <a href="#v1-en">Read about iOS 1.0 (build 4)</a></p>
+      <h3>Your iPhone and your choices</h3>
+      <p>You can journal, focus, collect cards and export without an account. Kelyu keeps your profile, local identifiers, preferences, notes, moods, sessions, dates, collection and balances on your phone. Online processing described below is separate from archive sync. We do not use advertising or third-party analytics SDKs or track you across apps or websites.</p>
+      <p>The camera or system picker lets you attach a photo. We keep a resized copy, date and caption without scanning your library. Skip photos or change permissions in iOS Settings. Existing copies remain. Card tilt uses live gyroscope readings without storing or sending them.</p>
+      <p>Pasting a backup reads your clipboard and can replace progress. Import only trusted data. Loading an external avatar can disclose your IP and image URL to its host. JSON exports and posters use temporary files and the iOS share sheet. Check the destination and its policies. JSON may include personal records and captions but omits memory photo files. Save originals separately.</p>
+      <h3>Apple purchases</h3>
+      <p>On iOS 16 or later, Apple handles payment and verification. StoreKit provides product and transaction identifiers, purchase and revocation dates and environment for local entitlement checks and restoration. We do not receive your card number. Use the original Apple Account to restore. Deleting a Kelyu account does not erase Apple transactions.</p>
+      <h3>Optional email account</h3>
+      <p>Cloudflare Workers and D1 process email, account ID, registration order, code verification records, sessions and token digests for authentication. An installation ID and IP-derived limits help prevent abuse. Resend delivers one-time codes to your email from xbin5190.com and may keep delivery records. Codes expire in five minutes. Never share a code.</p>
+      <p>Signing in does not upload a journal archive. Cloud writes are closed. Where an archive already exists, the service can read it for retrieval, export or deletion. Private Cloudflare R2 storage is not end-to-end encrypted. Cloudflare and Resend may process data outside your country, including in the US.</p>
+      <h3>Online AI and photos</h3>
+      <p>Online AI is off by default. Only after you turn on Online AI under Profile (Passport) and accept the in-app notice does Kelyu send entry text, captions, time, duration, activity category, language and attached images, even without a caption, through a Cloudflare relay to DeepSeek for classification and titles. Card details, notes, tags and progress summaries such as experience, activity duration and packs earned can inform card text or personalized messages, including when returning to the app. This can happen without signing in or syncing.</p>
+      <p>The relay uses installation and IP digests and counters for limits and costs. Its quota cache entries are set to expire two minutes after the next UTC midnight. This limit does not apply to separate accounting or provider logs. DeepSeek processes inputs and generates responses, potentially in another country. Provider logs and retention may differ. Do not assume immediate deletion or exclusion from training. Avoid sensitive material and other people’s private information. AI results may be wrong. They are not medical advice.</p>
+      <p>Turn off Online AI under Profile (Passport) at any time to withdraw consent. Kelyu then cancels pending online requests and stops sending new ones; offline features and the local engine remain available. Signing out or revoking camera access does not change this setting. Withdrawal does not remove data already processed by providers. Contact us about questions or previously sent data.</p>
+      <h3>Retention, deletion and help</h3>
+      <p>In Profile → Manage, request a new code for Export account data or Delete Account. Confirm deletion to invalidate sessions, remove the account and detach the registration number. Remaining storage cleanup is separate. Signing out or removing the app does not delete the account. Account deletion preserves local records and does not recall previously shared copies.</p>
+      <p>Security records, delivery logs, backups and provider records may remain for fraud prevention, recovery or legal obligations. Expiration of a code or session does not mean every log has been erased. We use support emails and details you provide to respond to requests.</p>
+      <p>Delete individual memories in Kelyu. To clear local data, choose Delete App in iOS. Offload App keeps data. Manage originals, exports and iOS backups separately. For access, correction, deletion or privacy concerns email us. We may verify your identity. Kelyu is not directed to children under 13. Parents can contact us about a child’s data. We will post changes here and update the date.</p>
+      <p><a href="support.html#en">Support</a> · <a href="mailto:kelyuapp@gmail.com">kelyuapp@gmail.com</a></p>
+    </section>
+    <section id="zh" lang="zh-Hans">
+      <h2>隐私政策 · iOS 1.1.0</h2>
+      <p>2026 年 12 月 17 日生效 · Yabin Xue · <a href="#v1-zh">查看 iOS 1.0（构建 4）</a></p>
+      <h3>本机记录与选择</h3>
+      <p>无需账号就能写日记、专注、收藏和导出。个人资料、本地标识、偏好、文字、心情、专注时段、日期、藏品和余额变动保存在手机上。下文的在线处理与存档同步相互独立。我们不接入广告或第三方统计 SDK，不跨应用或网站跟踪你。</p>
+      <p>拍照或用系统选图器添加照片时，本机会保存缩放副本、日期和说明，不扫描相册。你可以跳过或在 iOS 设置中调整权限，已有副本会保留。卡面倾斜实时使用陀螺仪读数，不记录或上传这些读数。</p>
+      <p>粘贴备份会读取剪贴板，恢复可能覆盖进度，请只导入可信资料。加载外部头像时，图片网站可能收到 IP 和图片地址。导出 JSON 和分享海报会生成临时文件并打开 iOS 分享面板。请检查接收方及其政策。JSON 可能含私人记录和照片说明，不含回忆照片文件，请另存原图。</p>
+      <h3>Apple 购买</h3>
+      <p>在 iOS 16 及以上系统，Apple 负责支付和验证。应用通过 StoreKit 获取商品和交易标识、购买及撤销日期、交易环境，用于本机核验权益和恢复购买。我们不接收银行卡号。恢复请用原 Apple 账户。注销刻律账号不会删除 Apple 交易记录。</p>
+      <h3>可选邮箱账号</h3>
+      <p>Cloudflare Workers 和 D1 处理邮箱、账号 ID、注册序号、验证码校验记录、会话及令牌摘要，用于身份验证。安装标识和基于 IP 的限流记录用于防滥用。Resend 从 xbin5190.com 向你的邮箱投递一次性验证码，可能保留投递记录。验证码 5 分钟有效，请勿转发。</p>
+      <p>登录不会上传日记存档。当前未开放云端写入。如已有云档，服务端可以读取，用于取回、导出或删除。Cloudflare R2 私有存储不提供端到端加密。Cloudflare 和 Resend 可能在你所在国家或地区以外处理数据，包括美国。</p>
+      <h3>在线 AI 与照片</h3>
+      <p>在线 AI 默认关闭。只有你在“我的”（护照页）中开启在线 AI 并确认应用内说明后，刻律才会通过 Cloudflare 中转将记录文字、配文、时间、时长、活动类别、语言和所附图片发送给 DeepSeek，用于分类和生成标题；没有配文的照片也可能发送。卡片信息、备注、标签和经验、活动时长、获得卡包数等进度摘要可用于生成卡片文字或个性化提示，回到应用前台也可能触发请求。未登录、未同步时也可能发生。</p>
+      <p>中转服务使用安装标识和 IP 的摘要及计数控制额度和成本。额度缓存设置在次日协调世界时（UTC）零点后两分钟到期，独立账本及服务商日志不适用这一期限。DeepSeek 处理输入并生成回复，可能涉及跨境处理。服务商的日志与保留规则可能不同，请勿假定数据会立即删除或一定不会用于训练。请避免提交敏感内容或他人隐私。AI 输出可能有误，不能作为医疗建议。</p>
+      <p>你可随时在“我的”（护照页）关闭在线 AI 撤回同意。关闭后刻律会取消尚未完成的在线请求并不再发送新的请求；离线功能和本地引擎仍可使用。退出登录或撤销相机权限不会改变此设置。撤回不删除服务商已处理的数据。如对已发送数据有疑问或希望查询，请联系我们。</p>
+      <h3>保留、删除与联系</h3>
+      <p>在“我的 → 管理”中选择“导出账号数据”或“注销账号”，重新获取验证码。确认注销后会话失效，账号删除，注册序号与身份解除关联，剩余存储清理另行处理。退出登录或删除应用不会注销账号。注销保留本机记录，无法收回已分享的副本。</p>
+      <p>防滥用记录、投递日志、备份和服务商记录可能因安全、恢复或法定义务继续保留。验证码或会话过期不代表全部日志已删除。我们使用来信地址及你提供的情况答复支持请求。</p>
+      <p>可在应用内删除单条回忆。清除本机资料请在 iOS 选择“删除 App”，“卸载 App”会保留数据。原图、导出文件和 iOS 备份请分别管理。查询、更正、删除或隐私问题请发邮件，我们可能核验身份。刻律不面向未满 13 岁的儿童，监护人可联系我们处理儿童数据。政策变化会在本页公布并更新日期。</p>
+      <p><a href="support.html#zh">应用支持</a> · <a href="mailto:kelyuapp@gmail.com">kelyuapp@gmail.com</a></p>
+    </section>
+    <section id="v1-en">
+      <h2>Privacy Policy</h2>
+      <p><strong>iOS 1.0 (build 4)</strong></p>
       <p>Last updated December 16, 2026 · Yabin Xue</p>
       <p>You can use Kelyu without signing in. This iOS release runs locally. It has no active account, cloud sync or remote AI service. We do not receive your journal or photos through those services. Kelyu includes no third-party ads or analytics and does not track you across apps or websites.</p>
       <h3>What stays on your iPhone</h3>
@@ -37,8 +82,9 @@
       <p>Local records remain until removed or replaced. You can delete a memory photo in the app. To remove all local app data, choose Delete App in iOS. Offloading keeps documents and data. Deleting Kelyu does not remove originals in Photos, exported or shared files, or existing device backups. Depending on your settings, iOS may back up app data. Manage these copies where they are stored.</p>
       <p>For privacy questions or requests, email <a href="mailto:kelyuapp@gmail.com">kelyuapp@gmail.com</a>. During beta testing, you can also send feedback through TestFlight. Please avoid sending private entries or backups. We will update this page if our practices change.</p>
     </section>
-    <section id="zh" lang="zh-Hans">
+    <section id="v1-zh" lang="zh-Hans">
       <h2>隐私政策</h2>
+      <p><strong>iOS 1.0（构建 4）</strong></p>
       <p>更新于 2026 年 12 月 16 日 · Yabin Xue</p>
       <p>使用 Kelyu 无需登录。本版 iOS 应用在本机运行，未启用账号、云同步或远程 AI 服务。开发者不会通过这些服务收到你的记录或照片。应用未接入第三方广告或统计服务，不会跨应用或网站跟踪你。</p>
       <h3>保存在 iPhone 上的内容</h3>
